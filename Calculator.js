@@ -11,7 +11,7 @@ function getNumber(numberString) {
         }
     }
 }
-
+ //test
 const number1 = getNumber("1");
 const number2 = getNumber("2");
 
